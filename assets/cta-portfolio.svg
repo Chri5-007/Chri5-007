@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="276" height="58" viewBox="0 0 276 58" role="img" aria-label="Visit Portfolio">
+  <polygon points="10,1 266,1 275,29 266,57 10,57 1,29" fill="#170d30" stroke="#f5c6dc" stroke-opacity="0.65" stroke-width="1.2"/>
+  <text x="26" y="25" fill="#f5c6dc" font-family="'JetBrains Mono', Consolas, monospace" font-size="9.5" font-weight="700">WEBSITE</text>
+  <text x="26" y="43" fill="#f3ebf9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="700">🌐 Portfolio</text>
+  <text x="250" y="36" text-anchor="end" fill="#f5c6dc" font-family="'JetBrains Mono', monospace" font-size="15">↗</text>
+</svg>

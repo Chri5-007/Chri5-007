@@ -1,133 +1,244 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="100%" shape-rendering="crispEdges">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="100%" shape-rendering="crispEdges" role="img" aria-labelledby="banner-title banner-desc">
+  <title id="banner-title">CHRIS N'CHO (@Chri5-007) - Twilight Sakura Waterfall Banner</title>
+  <desc id="banner-desc">Animated pixel-art midnight-purple sakura waterfall landscape with twinkling stars, glowing moon, drifting petals, and Cyber-SOC title badge for Chris N'Cho.</desc>
   <defs>
     <pattern id="blossom" width="12" height="12" patternUnits="userSpaceOnUse">
       <rect width="12" height="12" fill="#f5b5c8"/>
-      <rect x="2" y="2" width="4" height="4" fill="#e98aa6"/>
-      <rect x="8" y="6" width="4" height="4" fill="#e98aa6"/>
-      <rect x="8" y="1" width="2" height="2" fill="#fff0f5"/>
-      <rect x="1" y="8" width="2" height="2" fill="#fff0f5"/>
+      <rect x="1" y="1" width="4" height="4" fill="#e98aa6"/>
+      <rect x="7" y="6" width="4" height="4" fill="#d96c92"/>
+      <rect x="8" y="1" width="3" height="3" fill="#fff0f6"/>
+      <rect x="2" y="8" width="2" height="2" fill="#ffd6e5"/>
+    </pattern>
+    <pattern id="blossomDark" width="12" height="12" patternUnits="userSpaceOnUse">
+      <rect width="12" height="12" fill="#c96b92"/>
+      <rect x="2" y="2" width="4" height="4" fill="#a64d79"/>
+      <rect x="7" y="7" width="3" height="3" fill="#f5b5c8"/>
     </pattern>
     <pattern id="moss" width="8" height="8" patternUnits="userSpaceOnUse">
-      <rect width="8" height="8" fill="#4a3a6e"/>
-      <rect x="1" y="1" width="3" height="3" fill="#6b5a9a"/>
-      <rect x="5" y="5" width="2" height="2" fill="#342852"/>
+      <rect width="8" height="8" fill="#2c204a"/>
+      <rect x="1" y="1" width="3" height="3" fill="#4f3d7a"/>
+      <rect x="5" y="5" width="2" height="2" fill="#1c1333"/>
     </pattern>
     <pattern id="pinkbush" width="10" height="10" patternUnits="userSpaceOnUse">
-      <rect width="10" height="10" fill="#3a2d5e"/>
+      <rect width="10" height="10" fill="#261942"/>
       <rect x="2" y="2" width="4" height="4" fill="#f5b5c8"/>
-      <rect x="6" y="6" width="3" height="3" fill="#c98ad6"/>
+      <rect x="6" y="6" width="3" height="3" fill="#c9a8f0"/>
+      <rect x="1" y="7" width="2" height="2" fill="#fff0f6"/>
     </pattern>
     <symbol id="pine" viewBox="0 0 30 60">
-      <polygon points="15,0 18,6 16,6 21,14 18,14 25,24 20,24 28,34 20,34 30,46 0,46 10,34 2,34 10,24 5,24 12,14 9,14 14,6 12,6" fill="#2e2249"/>
-      <rect x="13" y="46" width="4" height="14" fill="#3a2418"/>
+      <polygon points="15,0 18,6 16,6 21,14 18,14 25,24 20,24 28,34 20,34 30,46 0,46 10,34 2,34 10,24 5,24 12,14 9,14 14,6 12,6" fill="#1d1338"/>
+      <polygon points="15,0 17,6 15,6 19,14 16,14 21,24 15,24 15,46 0,46 10,34 2,34 10,24 5,24 12,14 9,14 14,6 12,6" fill="#291c4d"/>
+      <rect x="13" y="46" width="4" height="14" fill="#2b1929"/>
     </symbol>
-    <clipPath id="fallClip"><rect x="500" y="100" width="160" height="165"/></clipPath>
+    <clipPath id="fallClip"><rect x="500" y="96" width="160" height="168"/></clipPath>
+    <clipPath id="sceneClip"><rect x="0" y="0" width="1200" height="300" rx="14"/></clipPath>
   </defs>
 
   <style>
-    .fall { animation: flow 0.8s steps(4) infinite; }
-    @keyframes flow { from { transform: translateY(0); } to { transform: translateY(40px); } }
-    .shine { animation: shine 2s steps(2) infinite; }
+    .fall-fast { animation: flowA 0.72s steps(6) infinite; }
+    .fall-slow { animation: flowB 1.1s steps(6) infinite; }
+    .mist { animation: mistPop 1.6s steps(4) infinite; }
+    .m2 { animation-delay: -0.8s; }
+    .shine { animation: shine 2s steps(3) infinite; }
     .s2 { animation-delay: -1s; }
-    @keyframes shine { 0%,100% { opacity: 1; } 50% { opacity: 0.25; } }
-    .petal { animation: petal 8s steps(12) infinite; }
-    .p2 { animation-delay: -3s; }
-    .p3 { animation-delay: -5.5s; }
-    @keyframes petal { 0% { transform: translate(0,0); opacity: 0; } 10% { opacity: 1; } 100% { transform: translate(60px,300px); opacity: 0; } }
+    .star { animation: twinkle 2.4s steps(3) infinite; }
+    .st2 { animation-delay: -0.9s; }
+    .st3 { animation-delay: -1.7s; }
+    .petal { animation: petal 7.5s steps(14) infinite; }
+    .p2 { animation-delay: -1.4s; }
+    .p3 { animation-delay: -2.8s; }
+    .p4 { animation-delay: -4.2s; }
+    .p5 { animation-delay: -5.6s; }
+    .p6 { animation-delay: -6.4s; }
+    .firefly { animation: ff 3.4s steps(5) infinite; }
+    .ff2 { animation-delay: -1.7s; }
+    .blink { animation: blinkDot 1.4s steps(2) infinite; }
+    @keyframes flowA { from { transform: translateY(-48px); } to { transform: translateY(0px); } }
+    @keyframes flowB { from { transform: translateY(-36px); } to { transform: translateY(0px); } }
+    @keyframes mistPop { 0%, 100% { transform: translateY(0); opacity: 0.9; } 50% { transform: translateY(-6px); opacity: 0.35; } }
+    @keyframes shine { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
+    @keyframes twinkle { 0%, 100% { opacity: 1; } 50% { opacity: 0.2; } }
+    @keyframes petal { 0% { transform: translate(0, 0); opacity: 0; } 12% { opacity: 0.95; } 88% { opacity: 0.85; } 100% { transform: translate(76px, 290px); opacity: 0; } }
+    @keyframes ff { 0%, 100% { transform: translate(0, 0); opacity: 0.95; } 50% { transform: translate(6px, -8px); opacity: 0.25; } }
+    @keyframes blinkDot { 0%, 100% { opacity: 1; } 50% { opacity: 0.2; } }
+    @media (prefers-reduced-motion: reduce) {
+      .fall-fast, .fall-slow, .mist, .shine, .star, .petal, .firefly, .blink { animation: none !important; }
+    }
   </style>
 
-  <!-- Ciel -->
-  <rect width="1200" height="300" fill="#e9dcf2"/>
-  <rect width="1200" height="60" fill="#f3ebf9"/>
+  <g clip-path="url(#sceneClip)">
+    <!-- Pixel-Stepped Twilight Midnight Sky -->
+    <rect x="0" y="0" width="1200" height="300" fill="#5e3d8f"/>
+    <rect x="0" y="0" width="1200" height="165" fill="#442b78"/>
+    <rect x="0" y="0" width="1200" height="125" fill="#2f1c59"/>
+    <rect x="0" y="0" width="1200" height="85" fill="#1e113d"/>
+    <rect x="0" y="0" width="1200" height="45" fill="#120926"/>
 
-  <!-- Montagnes lointaines -->
-  <polygon points="0,150 40,120 70,135 110,90 150,120 190,100 230,140 280,110 320,150 380,125 430,150 480,105 530,140 580,120 640,150 700,110 760,140 810,95 860,130 910,115 960,150 1020,110 1080,140 1130,100 1170,130 1200,120 1200,300 0,300" fill="#7d6aa8"/>
-  <polygon points="0,180 60,160 120,175 200,150 280,180 360,160 440,185 520,165 600,185 700,160 800,180 900,155 1000,180 1100,160 1200,175 1200,300 0,300" fill="#4f3d7a"/>
+    <!-- Horizon Sakura Glow Band -->
+    <rect x="0" y="135" width="1200" height="22" fill="#8b529e" opacity="0.45"/>
+    <rect x="440" y="120" width="320" height="36" fill="#c77aa6" opacity="0.25"/>
 
-  <!-- Sapins en arrière-plan -->
-  <use href="#pine" x="20" y="60" width="32" height="64"/>
-  <use href="#pine" x="70" y="40" width="40" height="80"/>
-  <use href="#pine" x="130" y="70" width="28" height="56"/>
-  <use href="#pine" x="180" y="30" width="44" height="88"/>
-  <use href="#pine" x="240" y="60" width="30" height="60"/>
-  <use href="#pine" x="860" y="40" width="40" height="80"/>
-  <use href="#pine" x="920" y="70" width="28" height="56"/>
-  <use href="#pine" x="1000" y="30" width="44" height="88"/>
-  <use href="#pine" x="1070" y="60" width="32" height="64"/>
-  <use href="#pine" x="1140" y="50" width="36" height="72"/>
+    <!-- Twinkling Pixel Stars -->
+    <rect class="star" x="490" y="18" width="4" height="4" fill="#fff0f6"/>
+    <rect class="star st2" x="556" y="34" width="3" height="3" fill="#d9b8f0"/>
+    <rect class="star st3" x="628" y="14" width="4" height="4" fill="#f5c6dc"/>
+    <rect class="star" x="712" y="28" width="3" height="3" fill="#fff0f6"/>
+    <rect class="star st2" x="780" y="18" width="4" height="4" fill="#38bdf8"/>
+    <rect class="star st3" x="860" y="32" width="3" height="3" fill="#f5c6dc"/>
+    <rect class="star" x="954" y="20" width="4" height="4" fill="#fff0f6"/>
+    <rect class="star st2" x="1120" y="24" width="4" height="4" fill="#d9b8f0"/>
 
-  <!-- Rochers centraux -->
-  <polygon points="330,60 380,80 400,130 430,170 440,240 420,300 300,300 310,200 290,150 320,110" fill="#6e5a8c"/>
-  <polygon points="350,90 375,105 390,140 400,200 380,260 340,260 340,160" fill="#b9a9d6"/>
-  <polygon points="700,90 730,100 750,140 760,300 680,300 690,200 670,150" fill="#6e5a8c"/>
-  <polygon points="710,120 730,140 735,200 720,260 700,200" fill="#4a3c66"/>
+    <!-- Glowing Pixel Moon (Right Sky) -->
+    <rect x="650" y="16" width="54" height="54" fill="#f5c6dc" opacity="0.12"/>
+    <rect x="658" y="24" width="38" height="38" fill="#f5c6dc" opacity="0.22"/>
+    <rect x="664" y="30" width="26" height="26" fill="#fff0f6"/>
+    <rect x="668" y="34" width="6" height="6" fill="#e9dcf2"/>
+    <rect x="680" y="46" width="4" height="4" fill="#e9dcf2"/>
 
-  <!-- Falaise gauche -->
-  <polygon points="0,90 40,80 80,95 110,80 150,100 170,130 200,150 230,190 260,300 0,300" fill="#7f72a3"/>
-  <polygon points="20,120 60,110 90,130 110,160 90,200 40,190 20,160" fill="#c4b8e0"/>
-  <polygon points="0,200 40,190 60,230 30,260 0,250" fill="#4a3c66"/>
+    <!-- Distant Layered Mountains -->
+    <polygon points="0,150 40,118 75,134 115,88 155,120 195,96 235,138 285,108 325,148 385,122 435,148 485,102 535,138 585,116 645,148 705,108 765,138 815,92 865,128 915,112 965,148 1025,108 1085,138 1135,96 1175,128 1200,118 1200,300 0,300" fill="#4f387d"/>
+    <polygon points="0,180 65,156 130,174 205,146 285,178 365,156 445,182 525,162 605,182 705,156 805,178 905,152 1005,178 1105,156 1200,172 1200,300 0,300" fill="#322159"/>
 
-  <!-- Falaise droite -->
-  <polygon points="1200,80 1150,95 1120,85 1090,110 1070,140 1040,160 1010,200 980,260 960,300 1200,300" fill="#7f72a3"/>
-  <polygon points="1180,120 1140,130 1120,160 1140,190 1180,180" fill="#c4b8e0"/>
+    <!-- Background Pine Forest -->
+    <use href="#pine" x="20" y="64" width="32" height="64"/>
+    <use href="#pine" x="72" y="44" width="40" height="80"/>
+    <use href="#pine" x="132" y="72" width="28" height="56"/>
+    <use href="#pine" x="182" y="34" width="44" height="88"/>
+    <use href="#pine" x="242" y="62" width="30" height="60"/>
+    <use href="#pine" x="862" y="42" width="40" height="80"/>
+    <use href="#pine" x="922" y="72" width="28" height="56"/>
+    <use href="#pine" x="1002" y="34" width="44" height="88"/>
+    <use href="#pine" x="1072" y="62" width="32" height="64"/>
+    <use href="#pine" x="1142" y="52" width="36" height="72"/>
 
-  <!-- Cerisier gauche -->
-  <polygon points="150,230 170,230 175,300 140,300" fill="#3a2a4a"/>
-  <rect x="120" y="200" width="30" height="6" fill="#3a2a4a"/>
-  <rect x="170" y="180" width="26" height="6" fill="#3a2a4a"/>
-  <polygon points="20,170 60,150 70,120 110,110 130,80 170,70 200,90 240,80 270,110 300,120 320,160 300,190 260,200 230,230 170,230 130,210 80,215 40,200" fill="url(#blossom)"/>
-  <polygon points="90,160 120,150 150,165 130,190 100,185" fill="url(#blossom)"/>
+    <!-- Central Waterfall Cliffs & Highlighted Rock Faces -->
+    <polygon points="330,62 380,82 405,132 432,172 444,242 424,300 296,300 308,200 288,150 320,110" fill="#4b3873"/>
+    <polygon points="350,92 376,108 392,142 402,202 382,262 340,262 340,162" fill="#7c66ab"/>
+    <polygon points="700,88 732,98 752,140 762,300 676,300 688,198 668,148" fill="#4b3873"/>
+    <polygon points="710,118 732,140 736,200 720,260 698,200" fill="#2e1f4d"/>
 
-  <!-- Cerisier droit -->
-  <polygon points="840,300 860,240 880,210 900,200 920,180 940,170 960,150 975,130 990,120 1000,140 980,170 960,210 940,240 930,300" fill="#3a2a4a"/>
-  <polygon points="760,60 800,40 850,30 900,45 950,25 1000,40 1040,60 1070,90 1060,130 1020,150 1000,190 950,200 900,185 860,210 820,190 790,160 770,120" fill="url(#blossom)"/>
-  <polygon points="1040,150 1080,140 1120,160 1110,190 1070,200 1040,180" fill="#f5b5c8"/>
+    <!-- Left & Right Cliffs -->
+    <polygon points="0,92 42,82 82,96 112,80 152,102 172,132 202,152 232,192 262,300 0,300" fill="#523f7d"/>
+    <polygon points="22,122 62,112 92,132 112,162 92,202 42,192 22,162" fill="#816bb0"/>
+    <polygon points="0,202 42,192 62,232 32,262 0,252" fill="#2c1d4a"/>
 
-  <!-- Cascade -->
-  <rect x="480" y="90" width="200" height="22" fill="#4a3c66"/>
-  <rect x="500" y="100" width="160" height="165" fill="#d4c8ef"/>
-  <g clip-path="url(#fallClip)">
-    <g class="fall">
-      <rect x="510" y="90" width="20" height="30" fill="#ffffff"/>
-      <rect x="560" y="100" width="12" height="36" fill="#ffffff"/>
-      <rect x="600" y="92" width="24" height="28" fill="#ffffff"/>
-      <rect x="530" y="140" width="16" height="30" fill="#f0eaff"/>
-      <rect x="620" y="150" width="20" height="30" fill="#ffffff"/>
-      <rect x="510" y="190" width="24" height="30" fill="#f0eaff"/>
-      <rect x="575" y="200" width="16" height="30" fill="#ffffff"/>
-      <rect x="640" y="220" width="16" height="30" fill="#f0eaff"/>
-      <rect x="520" y="240" width="20" height="30" fill="#ffffff"/>
+    <polygon points="1200,82 1150,96 1120,86 1090,112 1070,142 1040,162 1010,202 980,262 960,300 1200,300" fill="#523f7d"/>
+    <polygon points="1180,122 1140,132 1120,162 1140,192 1180,182" fill="#816bb0"/>
+
+    <!-- Waterfall Base & Multi-Speed Animated Flow -->
+    <rect x="480" y="88" width="200" height="22" fill="#2c1d4a"/>
+    <rect x="500" y="96" width="160" height="168" fill="#a88ee0"/>
+    <rect x="520" y="96" width="120" height="168" fill="#cbb8f5"/>
+    <g clip-path="url(#fallClip)">
+      <g class="fall-slow">
+        <rect x="504" y="40" width="14" height="30" fill="#d9c9ff"/>
+        <rect x="548" y="64" width="18" height="34" fill="#f5c6dc"/>
+        <rect x="596" y="48" width="14" height="30" fill="#d9c9ff"/>
+        <rect x="638" y="68" width="16" height="30" fill="#f5c6dc"/>
+        <rect x="504" y="130" width="14" height="30" fill="#d9c9ff"/>
+        <rect x="548" y="154" width="18" height="34" fill="#f5c6dc"/>
+        <rect x="596" y="138" width="14" height="30" fill="#d9c9ff"/>
+        <rect x="638" y="158" width="16" height="30" fill="#f5c6dc"/>
+        <rect x="504" y="220" width="14" height="30" fill="#d9c9ff"/>
+        <rect x="548" y="244" width="18" height="34" fill="#f5c6dc"/>
+        <rect x="596" y="228" width="14" height="30" fill="#d9c9ff"/>
+      </g>
+      <g class="fall-fast">
+        <rect x="514" y="20" width="18" height="28" fill="#fff0f6"/>
+        <rect x="564" y="44" width="14" height="32" fill="#ffffff"/>
+        <rect x="608" y="28" width="22" height="26" fill="#fff0f6"/>
+        <rect x="530" y="96" width="16" height="28" fill="#ffffff"/>
+        <rect x="580" y="114" width="18" height="28" fill="#f0eaff"/>
+        <rect x="626" y="102" width="18" height="28" fill="#ffffff"/>
+        <rect x="514" y="164" width="22" height="28" fill="#fff0f6"/>
+        <rect x="572" y="182" width="16" height="28" fill="#ffffff"/>
+        <rect x="614" y="170" width="20" height="28" fill="#fff0f6"/>
+        <rect x="526" y="226" width="20" height="28" fill="#ffffff"/>
+        <rect x="588" y="238" width="18" height="28" fill="#fff0f6"/>
+      </g>
     </g>
+
+    <!-- Waterfall Mist Puffs -->
+    <g class="mist">
+      <rect x="492" y="250" width="24" height="10" fill="#fff0f6"/>
+      <rect x="536" y="248" width="32" height="12" fill="#f5c6dc"/>
+      <rect x="596" y="250" width="28" height="10" fill="#fff0f6"/>
+      <rect x="642" y="252" width="22" height="10" fill="#d9c9ff"/>
+    </g>
+    <g class="mist m2">
+      <rect x="514" y="254" width="22" height="8" fill="#ffffff"/>
+      <rect x="572" y="252" width="26" height="10" fill="#fff0f6"/>
+      <rect x="622" y="254" width="24" height="8" fill="#f5c6dc"/>
+    </g>
+
+    <!-- Moonlit Basin & Shimmering Reflections -->
+    <rect x="420" y="256" width="350" height="44" fill="#3a2c70"/>
+    <rect x="420" y="256" width="350" height="5" fill="#c9a8f0"/>
+    <rect x="466" y="272" width="52" height="4" fill="#f5c6dc" class="shine"/>
+    <rect x="564" y="280" width="44" height="4" fill="#38bdf8" class="shine s2"/>
+    <rect x="646" y="286" width="60" height="4" fill="#c9a8f0" class="shine s2"/>
+    <rect x="716" y="268" width="42" height="4" fill="#f5c6dc" class="shine"/>
+
+    <!-- Basin Rocks -->
+    <polygon points="380,270 410,255 442,262 462,285 452,300 380,300" fill="#2c1d4a"/>
+    <polygon points="390,278 410,268 426,276 410,290 392,290" fill="#6f5aa6"/>
+    <polygon points="790,270 820,258 852,268 872,300 790,300" fill="#2c1d4a"/>
+
+    <!-- Cherry Blossom Tree Left (with Depth Layer) -->
+    <polygon points="150,230 172,230 178,300 140,300" fill="#261836"/>
+    <rect x="120" y="200" width="30" height="6" fill="#261836"/>
+    <rect x="170" y="180" width="26" height="6" fill="#261836"/>
+    <polygon points="16,174 58,154 68,124 108,112 128,82 170,72 202,92 242,82 272,112 304,122 324,162 302,192 262,202 232,232 172,232 132,212 82,216 40,202" fill="url(#blossomDark)"/>
+    <polygon points="22,168 62,148 72,118 112,108 132,78 172,68 200,88 238,78 268,108 298,118 316,156 296,186 258,196 228,224 172,224 132,204 82,210 42,196" fill="url(#blossom)"/>
+    <polygon points="92,158 122,148 152,164 132,188 102,184" fill="url(#blossom)"/>
+
+    <!-- Cherry Blossom Tree Right (with Depth Layer) -->
+    <polygon points="840,300 860,240 880,210 900,200 920,180 940,170 960,150 975,130 990,120 1000,140 980,170 960,210 940,240 930,300" fill="#261836"/>
+    <polygon points="756,64 798,42 848,32 898,46 948,26 998,42 1040,62 1072,94 1062,134 1022,154 1002,194 952,204 902,188 862,214 822,194 790,164 768,124" fill="url(#blossomDark)"/>
+    <polygon points="762,58 802,38 852,28 900,42 950,24 1000,38 1038,58 1066,88 1056,128 1018,148 998,186 948,196 900,180 860,204 822,186 792,156 774,118" fill="url(#blossom)"/>
+    <polygon points="1040,150 1082,140 1122,160 1112,190 1072,200 1040,180" fill="#f5b5c8"/>
+
+    <!-- Ground, Moss & Sakura Bushes -->
+    <polygon points="0,250 60,235 120,245 180,240 200,270 200,300 0,300" fill="url(#moss)"/>
+    <polygon points="0,265 40,262 80,270 60,300 0,300" fill="url(#pinkbush)"/>
+    <polygon points="100,270 180,262 200,300 90,300" fill="url(#pinkbush)"/>
+    <polygon points="1200,250 1140,240 1080,250 1040,270 1040,300 1200,300" fill="url(#moss)"/>
+    <polygon points="1100,270 1200,262 1200,300 1110,300" fill="url(#pinkbush)"/>
+    <polygon points="860,285 920,278 960,300 860,300" fill="url(#moss)"/>
+
+    <!-- Pixel Fireflies near Moss & Trees -->
+    <rect class="firefly" x="128" y="232" width="4" height="4" fill="#6ee7b7"/>
+    <rect class="firefly ff2" x="234" y="218" width="4" height="4" fill="#f5c6dc"/>
+    <rect class="firefly" x="964" y="236" width="4" height="4" fill="#6ee7b7"/>
+    <rect class="firefly ff2" x="1084" y="220" width="4" height="4" fill="#38bdf8"/>
+
+    <!-- Falling Sakura Petals -->
+    <rect class="petal" x="260" y="40" width="5" height="4" fill="#f5c6dc"/>
+    <rect class="petal p2" x="430" y="25" width="4" height="4" fill="#e98aa6"/>
+    <rect class="petal p3" x="610" y="30" width="5" height="4" fill="#f5c6dc"/>
+    <rect class="petal p4" x="770" y="45" width="4" height="4" fill="#c9a8f0"/>
+    <rect class="petal p5" x="920" y="35" width="5" height="4" fill="#fff0f6"/>
+    <rect class="petal p6" x="1050" y="55" width="4" height="4" fill="#f5b5c8"/>
+
+    <!-- Upgraded Cyber-Sakura Pixel Title Plaque -->
+    <rect x="34" y="22" width="430" height="92" fill="#120926" opacity="0.92"/>
+    <rect x="34" y="22" width="430" height="4" fill="#f5c6dc"/>
+    <rect x="34" y="110" width="430" height="2" fill="#c9a8f0" opacity="0.5"/>
+    <!-- Pixel Corner Brackets -->
+    <rect x="34" y="22" width="12" height="4" fill="#38bdf8"/>
+    <rect x="34" y="22" width="4" height="16" fill="#38bdf8"/>
+    <rect x="452" y="22" width="12" height="4" fill="#38bdf8"/>
+    <rect x="460" y="22" width="4" height="16" fill="#38bdf8"/>
+
+    <!-- Live SOC Status Dot -->
+    <rect class="blink" x="52" y="37" width="6" height="6" fill="#6ee7b7"/>
+    <text x="66" y="43" font-family="Courier New, monospace" font-weight="bold" font-size="11" fill="#6ee7b7" letter-spacing="1.4">SOC NODE // @CHRI5-007</text>
+
+    <!-- Main Pixel-Style Title with Shadow -->
+    <text x="54" y="82" font-family="Courier New, monospace" font-weight="bold" font-size="42" fill="#4f2b6e">CHRIS N'CHO</text>
+    <text x="52" y="80" font-family="Courier New, monospace" font-weight="bold" font-size="42" fill="#f5c6dc">CHRIS N'CHO</text>
+
+    <!-- Crisp Subtitle -->
+    <text x="52" y="101" font-family="Courier New, monospace" font-weight="bold" font-size="11.5" fill="#f0eaff" letter-spacing="1.4">CS STUDENT · NETWORKS · ASPIRING SOC ANALYST</text>
   </g>
-
-  <!-- Bassin -->
-  <rect x="430" y="255" width="330" height="45" fill="#5a4a9a"/>
-  <rect x="430" y="255" width="330" height="5" fill="#b9a9f0"/>
-  <rect x="470" y="272" width="50" height="5" fill="#b9a9f0" class="shine"/>
-  <rect x="640" y="284" width="60" height="5" fill="#b9a9f0" class="shine s2"/>
-  <rect x="720" y="266" width="40" height="5" fill="#b9a9f0" class="shine"/>
-
-  <!-- Rochers du bassin -->
-  <polygon points="380,270 410,255 440,262 460,285 450,300 380,300" fill="#4a3c66"/>
-  <polygon points="390,278 410,268 425,276 410,290 392,290" fill="#9d8fc4"/>
-  <polygon points="790,270 820,258 850,268 870,300 790,300" fill="#4a3c66"/>
-
-  <!-- Sol et mousse -->
-  <polygon points="0,250 60,235 120,245 180,240 200,270 200,300 0,300" fill="url(#moss)"/>
-  <polygon points="0,265 40,262 80,270 60,300 0,300" fill="url(#pinkbush)"/>
-  <polygon points="100,270 180,262 200,300 90,300" fill="url(#pinkbush)"/>
-  <polygon points="1200,250 1140,240 1080,250 1040,270 1040,300 1200,300" fill="url(#moss)"/>
-  <polygon points="1100,270 1200,262 1200,300 1110,300" fill="url(#pinkbush)"/>
-  <polygon points="860,285 920,278 960,300 860,300" fill="url(#moss)"/>
-
-  <!-- Pétales qui tombent -->
-  <rect class="petal" x="300" y="60" width="4" height="4" fill="#f5b5c8"/>
-  <rect class="petal p2" x="620" y="50" width="4" height="4" fill="#c9a8f0"/>
-  <rect class="petal p3" x="880" y="90" width="4" height="4" fill="#e98aa6"/>
-
-  <!-- Titre -->
-  <rect x="40" y="26" width="400" height="76" fill="#2a1d45" opacity="0.88"/>
-  <rect x="40" y="26" width="400" height="4" fill="#c9a8f0"/>
-  <text x="62" y="78" font-family="Courier New, monospace" font-weight="bold" font-size="46" fill="#f5b5c8">CHRIS N'CHO</text>
-  <text x="62" y="96" font-family="Courier New, monospace" font-size="12" fill="#f0eaff" letter-spacing="2">COMPUTER SCIENCE STUDENT</text>
 </svg>

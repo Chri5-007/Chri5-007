@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="132" viewBox="0 0 860 132" role="img" aria-label="Beyond Code: Gaming, Basketball, Music">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d071c"/>
+      <stop offset="100%" stop-color="#1b1036"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
+      .eq1 { animation: eq 0.9s ease-in-out infinite alternate; }
+      .eq2 { animation: eq 0.7s ease-in-out 0.2s infinite alternate; }
+      .eq3 { animation: eq 1.1s ease-in-out 0.35s infinite alternate; }
+      .eq4 { animation: eq 0.8s ease-in-out 0.1s infinite alternate; }
+      @keyframes eq { from { transform: scaleY(0.35); } to { transform: scaleY(1); } }
+      @media (prefers-reduced-motion: reduce) { .eq1, .eq2, .eq3, .eq4 { animation: none !important; } }
+    </style>
+  </defs>
+
+  <!-- Gaming -->
+  <rect x="0.5" y="0.5" width="276" height="131" rx="14" fill="url(#bg)" stroke="#f5c6dc" stroke-opacity="0.45"/>
+  <rect x="18" y="18" width="40" height="40" rx="10" fill="#211240" stroke="#f5c6dc" stroke-opacity="0.5"/>
+  <g transform="translate(26, 26)" fill="none" stroke="#f5c6dc" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="2" y="6" width="20" height="12" rx="4"/>
+    <line x1="6" y1="12" x2="10" y2="12"/><line x1="8" y1="10" x2="8" y2="14"/>
+    <circle cx="16" cy="11" r="1" fill="#f5c6dc"/><circle cx="18" cy="13" r="1" fill="#38bdf8"/>
+  </g>
+  <text x="72" y="34" fill="#f5c6dc" class="mono" font-size="10" font-weight="700">MODE // 01</text>
+  <text x="72" y="52" fill="#f3ebf9" class="sans" font-size="15.5" font-weight="800">Gaming</text>
+  <text x="18" y="86" fill="#d9b8f0" class="sans" font-size="12">Gaming enthusiast —</text>
+  <text x="18" y="106" fill="#c9a8f0" class="sans" font-size="12">strategy, curiosity &amp; focus.</text>
+
+  <!-- Basketball -->
+  <rect x="292.5" y="0.5" width="276" height="131" rx="14" fill="url(#bg)" stroke="#38bdf8" stroke-opacity="0.45"/>
+  <rect x="310" y="18" width="40" height="40" rx="10" fill="#211240" stroke="#38bdf8" stroke-opacity="0.5"/>
+  <g transform="translate(318, 26)" fill="none" stroke="#38bdf8" stroke-width="1.6">
+    <circle cx="12" cy="12" r="9"/>
+    <path d="M5 7c4 3 4 7 0 10M19 7c-4 3-4 7 0 10M3 12h18M12 3v18"/>
+  </g>
+  <text x="364" y="34" fill="#38bdf8" class="mono" font-size="10" font-weight="700">MODE // 02</text>
+  <text x="364" y="52" fill="#f3ebf9" class="sans" font-size="15.5" font-weight="800">Basketball</text>
+  <text x="310" y="86" fill="#d9b8f0" class="sans" font-size="12">Basketball lover —</text>
+  <text x="310" y="106" fill="#c9a8f0" class="sans" font-size="12">discipline, grit &amp; team spirit.</text>
+
+  <!-- Daily Music -->
+  <rect x="584.5" y="0.5" width="275" height="131" rx="14" fill="url(#bg)" stroke="#6ee7b7" stroke-opacity="0.45"/>
+  <rect x="602" y="18" width="40" height="40" rx="10" fill="#211240" stroke="#6ee7b7" stroke-opacity="0.5"/>
+  <g transform="translate(610, 26)" fill="none" stroke="#6ee7b7" stroke-width="1.6" stroke-linecap="round">
+    <path d="M4 14v-3a8 8 0 0 1 16 0v3"/>
+    <rect x="3" y="13" width="4" height="6" rx="1.5"/><rect x="17" y="13" width="4" height="6" rx="1.5"/>
+  </g>
+  <text x="656" y="34" fill="#6ee7b7" class="mono" font-size="10" font-weight="700">MODE // 03</text>
+  <text x="656" y="52" fill="#f3ebf9" class="sans" font-size="15.5" font-weight="800">Daily Music</text>
+  <g transform="translate(808, 22)">
+    <rect class="eq1" x="0" y="6" width="3.5" height="16" rx="1.5" fill="#f5c6dc" style="transform-origin: 1.75px 22px;"/>
+    <rect class="eq2" x="6" y="2" width="3.5" height="20" rx="1.5" fill="#38bdf8" style="transform-origin: 7.75px 22px;"/>
+    <rect class="eq3" x="12" y="8" width="3.5" height="14" rx="1.5" fill="#c9a8f0" style="transform-origin: 13.75px 22px;"/>
+    <rect class="eq4" x="18" y="4" width="3.5" height="18" rx="1.5" fill="#6ee7b7" style="transform-origin: 19.75px 22px;"/>
+  </g>
+  <text x="602" y="86" fill="#d9b8f0" class="sans" font-size="12">Music is part of my daily</text>
+  <text x="602" y="106" fill="#c9a8f0" class="sans" font-size="12">routine while coding &amp; learning.</text>
+</svg>

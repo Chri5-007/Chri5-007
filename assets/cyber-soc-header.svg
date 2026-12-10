@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="196" viewBox="0 0 860 196" role="img" aria-labelledby="soc-title soc-desc">
+  <title id="soc-title">SOC Node Console - Chris-Roland (@Chri5-007)</title>
+  <desc id="soc-desc">Cyber-SOC command console with hexagonal shield emblem, live network oscilloscope waveform, and identity readout.</desc>
+  <defs>
+    <linearGradient id="cyberBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b0618"/>
+      <stop offset="50%" stop-color="#170d30"/>
+      <stop offset="100%" stop-color="#271645"/>
+    </linearGradient>
+    <linearGradient id="neonBorder" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f5c6dc" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#c9a8f0" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="waveStroke" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#c9a8f0" stop-opacity="0.1"/>
+      <stop offset="35%" stop-color="#f5c6dc" stop-opacity="0.9"/>
+      <stop offset="70%" stop-color="#38bdf8" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#c9a8f0" stop-opacity="0.1"/>
+    </linearGradient>
+    <pattern id="hexGrid" width="28" height="24" patternUnits="userSpaceOnUse">
+      <path d="M14 0 L28 7 L28 17 L14 24 L0 17 L0 7 Z" fill="none" stroke="#c9a8f0" stroke-width="0.45" stroke-opacity="0.12"/>
+    </pattern>
+    <clipPath id="consoleClip"><rect x="1" y="1" width="858" height="194" rx="14"/></clipPath>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
+      .scanline { animation: scanY 4.5s linear infinite; }
+      .pulse { transform-box: fill-box; transform-origin: center; animation: pulseRing 2.2s cubic-bezier(0.2,0.8,0.2,1) infinite; }
+      .osc { stroke-dasharray: 28 12; animation: oscFlow 3.2s linear infinite; }
+      .shield-spin { transform-origin: 96px 98px; animation: spinSlow 18s linear infinite; }
+      .s-fall-1 { animation: sFall 6s linear infinite; }
+      .s-fall-2 { animation: sFall 8s linear infinite; }
+      .s-rise-1 { animation: sRise 6s ease-in-out infinite; }
+      @keyframes scanY { 0% { transform: translateY(-20px); opacity: 0; } 15% { opacity: 0.45; } 85% { opacity: 0.45; } 100% { transform: translateY(205px); opacity: 0; } }
+      @keyframes pulseRing { 0% { transform: scale(1); opacity: 0.9; } 75%, 100% { transform: scale(2.6); opacity: 0; } }
+      @keyframes oscFlow { from { stroke-dashoffset: 0; } to { stroke-dashoffset: -120; } }
+      @keyframes spinSlow { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+      @keyframes sFall { 0% { transform: translateY(0); opacity: 0; } 15% { opacity: 0.8; } 85% { opacity: 0.6; } 100% { transform: translateY(210px); opacity: 0; } }
+      @keyframes sRise { 0% { transform: translateY(0); opacity: 0; } 20% { opacity: 0.8; } 85% { opacity: 0.5; } 100% { transform: translateY(-210px); opacity: 0; } }
+      @media (prefers-reduced-motion: reduce) {
+        .scanline, .pulse, .osc, .shield-spin, .s-fall-1, .s-fall-2, .s-rise-1 { animation: none !important; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#consoleClip)">
+    <rect x="0" y="0" width="860" height="196" fill="url(#cyberBg)"/>
+    <rect x="0" y="0" width="860" height="196" fill="url(#hexGrid)"/>
+
+    <!-- Network Traffic Oscilloscope Across Background -->
+    <path class="osc" d="M 168 158 L 230 158 L 245 142 L 260 170 L 276 128 L 292 164 L 310 158 L 410 158 L 424 146 L 438 166 L 452 135 L 468 158 L 835 158" fill="none" stroke="url(#waveStroke)" stroke-width="1.6"/>
+
+    <!-- Seasonal Particle Layer -->
+    <!-- SEASON_EFFECT_START --><g class="season-layer" aria-hidden="true">
+      <circle class="s-fall-1" style="animation-delay:0s" cx="220" cy="-8" r="2" fill="#f5c6dc" opacity="0.7"/>
+      <circle class="s-fall-2" style="animation-delay:-3s" cx="540" cy="-8" r="2.2" fill="#38bdf8" opacity="0.6"/>
+      <circle class="s-fall-1" style="animation-delay:-1.6s" cx="760" cy="-8" r="2" fill="#c9a8f0" opacity="0.7"/>
+    </g><!-- SEASON_EFFECT_END -->
+
+    <rect class="scanline" x="0" y="0" width="860" height="2" fill="#f5c6dc" opacity="0.25"/>
+  </g>
+
+  <rect x="1" y="1" width="858" height="194" rx="14" fill="none" stroke="url(#neonBorder)" stroke-width="1.3"/>
+
+  <!-- Left Hexagonal SOC Shield Emblem -->
+  <g>
+    <circle class="shield-spin" cx="96" cy="98" r="56" fill="none" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1.2" stroke-dasharray="6 6"/>
+    <polygon points="96,36 149,67 149,129 96,160 43,129 43,67" fill="#130926" stroke="#f5c6dc" stroke-width="1.5"/>
+    <polygon points="96,48 138,72 138,124 96,148 54,124 54,72" fill="#1c0f38" stroke="#c9a8f0" stroke-opacity="0.45" stroke-width="1"/>
+    <!-- Shield Icon -->
+    <path d="M96 68 L116 76 V95 C116 110 107 121 96 126 C85 121 76 110 76 95 V76 Z" fill="#f5c6dc" fill-opacity="0.16" stroke="#f5c6dc" stroke-width="1.8" stroke-linejoin="round"/>
+    <polyline points="87,97 94,104 107,89" fill="none" stroke="#6ee7b7" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Center Identity Readout -->
+  <rect x="176" y="22" width="196" height="22" rx="6" fill="#12272a" stroke="#34d399" stroke-opacity="0.5"/>
+  <circle class="pulse" cx="190" cy="33" r="3.4" fill="#34d399"/>
+  <circle cx="190" cy="33" r="3" fill="#6ee7b7"/>
+  <text x="202" y="36.5" fill="#a7f3d0" class="mono" font-size="9.5" font-weight="700">SOC_NODE // CHRI5-007</text>
+
+  <rect x="382" y="22" width="134" height="22" rx="6" fill="#211240" stroke="#c9a8f0" stroke-opacity="0.45"/>
+  <text x="449" y="36.5" text-anchor="middle" fill="#f5c6dc" class="mono" font-size="9.5" font-weight="700"><!-- SEASON_LABEL_START -->WINTER<!-- SEASON_LABEL_END --> · <!-- CLOCK_START -->18:00 GMT<!-- CLOCK_END --></text>
+
+  <text x="176" y="76" fill="#f3ebf9" class="sans" font-size="28" font-weight="800" letter-spacing="-0.5">Chris-Roland <tspan fill="#f5c6dc" font-size="16" font-weight="700">(Chris N'Cho)</tspan></text>
+  <text x="176" y="102" fill="#d9b8f0" class="sans" font-size="14" font-weight="600">Computer Science Student · Networks &amp; Telecommunications</text>
+  <text x="176" y="124" fill="#38bdf8" class="mono" font-size="11.5" font-weight="700">&gt; target_role: SOC Analyst | Threat Detection &amp; Web Apps</text>
+
+  <!-- Right Telemetry Matrix Box -->
+  <rect x="614" y="22" width="222" height="152" rx="10" fill="#0d071c" stroke="#45336e" stroke-width="1"/>
+  <text x="630" y="44" fill="#f5c6dc" class="mono" font-size="10" font-weight="700" letter-spacing="1.1">NODE TELEMETRY</text>
+  <line x1="628" y1="53" x2="822" y2="53" stroke="#c9a8f0" stroke-opacity="0.22"/>
+
+  <text x="630" y="74" fill="#c9a8f0" class="mono" font-size="10">STATUS</text>
+  <text x="820" y="74" text-anchor="end" fill="#6ee7b7" class="mono" font-size="10" font-weight="700">LEARNING &amp; BUILDING</text>
+
+  <text x="630" y="96" fill="#c9a8f0" class="mono" font-size="10">TRAITS</text>
+  <text x="820" y="96" text-anchor="end" fill="#f3ebf9" class="mono" font-size="10">Curious · Persistent</text>
+
+  <text x="630" y="118" fill="#c9a8f0" class="mono" font-size="10">GITHUB</text>
+  <text x="820" y="118" text-anchor="end" fill="#f5c6dc" class="mono" font-size="10" font-weight="700"><!-- HERO_STATS_START -->@Chri5-007<!-- HERO_STATS_END --></text>
+
+  <rect x="630" y="134" width="190" height="26" rx="6" fill="#1b1036" stroke="#f5c6dc" stroke-opacity="0.4"/>
+  <text x="725" y="150.5" text-anchor="middle" fill="#f5c6dc" class="mono" font-size="9.5" font-weight="700">Consistency = Growth</text>
+</svg>

@@ -1,0 +1,38 @@
+name: Validate Profile SVGs & Assets
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Validate all SVG XML files and README asset links
+        run: |
+          python3 - <<'PY'
+          import glob, os, re, sys, xml.etree.ElementTree as ET
+
+          errors = 0
+          for svg in sorted(glob.glob("*.svg") + glob.glob("assets/*.svg")):
+              try:
+                  ET.parse(svg)
+              except Exception as e:
+                  print(f"INVALID XML: {svg} -> {e}")
+                  errors += 1
+
+          readme = open("README.md", encoding="utf-8").read()
+          for rel in set(re.findall(r'src="(\./[^"]+)"', readme)):
+              path = rel[2:]
+              if not os.path.exists(path):
+                  print(f"MISSING ASSET REFERENCED IN README: {path}")
+                  errors += 1
+
+          if errors:
+              sys.exit(1)
+          print("ALL SVGs VALID AND ALL README ASSET LINKS VERIFIED.")
+          PY
