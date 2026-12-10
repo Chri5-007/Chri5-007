@@ -78,11 +78,11 @@
   <a href="https://github.com/Chri5-007"><img src="./assets/cta-profile.svg" width="32%" alt="GitHub Profile" /></a>
 </p>
 
-<!-- 03.5 · LABS & SOC ROADMAP -->
+<!-- 03.5 · LEARNING ROADMAP -->
 <p align="center"><img src="./assets/galaxy-divider.svg" width="100%" alt="Galaxy Divider" /></p>
-<h3 align="center">🛰️ Labs &amp; SOC Roadmap</h3>
+<h3 align="center">🛰️ Learning Roadmap (In Progress)</h3>
 <p align="center">
-  <img src="./assets/bento-labs-roadmap.svg" width="100%" alt="SOC &amp; Network Labs Roadmap" />
+  <img src="./assets/bento-labs-roadmap.svg" width="100%" alt="Learning Roadmap &amp; Goals" />
 </p>
 
 <!-- 04 · GITHUB TELEMETRY -->
