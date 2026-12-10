@@ -34,12 +34,14 @@
 </p>
 
 <!-- 01 · IDENTITY -->
+<p align="center"><img src="./assets/galaxy-divider.svg" width="100%" alt="Galaxy Divider" /></p>
 <a id="about"></a>
 <p align="center">
   <img src="./assets/bento-identity-vision.svg" width="100%" alt="Identity, SOC Mission &amp; Core Interests" />
 </p>
 
 <!-- 02 · TECH ARSENAL -->
+<p align="center"><img src="./assets/galaxy-divider.svg" width="100%" alt="Galaxy Divider" /></p>
 <a id="stack"></a>
 <h3 align="center">🛠️ Tech Arsenal &amp; Environment</h3>
 
@@ -60,6 +62,7 @@
 </p>
 
 <!-- 03 · PROJECTS -->
+<p align="center"><img src="./assets/galaxy-divider.svg" width="100%" alt="Galaxy Divider" /></p>
 <a id="projects"></a>
 <h3 align="center">🚀 Portfolio &amp; Live Activity</h3>
 
@@ -75,7 +78,15 @@
   <a href="https://github.com/Chri5-007"><img src="./assets/cta-profile.svg" width="32%" alt="GitHub Profile" /></a>
 </p>
 
+<!-- 03.5 · LABS & SOC ROADMAP -->
+<p align="center"><img src="./assets/galaxy-divider.svg" width="100%" alt="Galaxy Divider" /></p>
+<h3 align="center">🛰️ Labs &amp; SOC Roadmap</h3>
+<p align="center">
+  <img src="./assets/bento-labs-roadmap.svg" width="100%" alt="SOC &amp; Network Labs Roadmap" />
+</p>
+
 <!-- 04 · GITHUB TELEMETRY -->
+<p align="center"><img src="./assets/galaxy-divider.svg" width="100%" alt="Galaxy Divider" /></p>
 <a id="stats"></a>
 <h3 align="center">📊 GitHub Telemetry &amp; Metrics</h3>
 
@@ -93,6 +104,7 @@
 </p>
 
 <!-- 05 · LIFESTYLE -->
+<p align="center"><img src="./assets/galaxy-divider.svg" width="100%" alt="Galaxy Divider" /></p>
 <a id="lifestyle"></a>
 <h3 align="center">⚡ A Little More About Me</h3>
 
@@ -106,6 +118,15 @@
   <a href="https://spotibadge.vercel.app/redirect/.eJwVzk1vgjAcgPHv0rMk2Dfpbk0EHGoE59jgYoB_qxykrhCFLvvuw9tz-B2eX2TRG5KZxHmp1LR0Maw7YKwN1K2ZygRsIXl68HhCBiv5Pfvqpgt27_ft2ezG-NilpZtolF8_j7uwGDw-ppE24-YW_kQnLxtyY6PHt306-ThrwfZwGNvk6vjH6dlnsR-tL5umL8LBoAWC-WRrajVn085dKRAE0yqAhlLBWK2JXglGIdA0WFH8cv3sFICuKSY-wYL6pKo58_Gy8pUArrlq0N8_uoxHUA.bjOnPiifHMwE6HoOqwUYWfqfcxQ">
     <img src="https://spotibadge.vercel.app/api/now-playing/.eJwVzk1vgjAcgPHv0rMk2Dfpbk0EHGoE59jgYoB_qxykrhCFLvvuw9tz-B2eX2TRG5KZxHmp1LR0Maw7YKwN1K2ZygRsIXl68HhCBiv5Pfvqpgt27_ft2ezG-NilpZtolF8_j7uwGDw-ppE24-YW_kQnLxtyY6PHt306-ThrwfZwGNvk6vjH6dlnsR-tL5umL8LBoAWC-WRrajVn085dKRAE0yqAhlLBWK2JXglGIdA0WFH8cv3sFICuKSY-wYL6pKo58_Gy8pUArrlq0N8_uoxHUA.bjOnPiifHMwE6HoOqwUYWfqfcxQ.svg?content_size=large&amp;background_type=blur_dark&amp;border_color=52525b&amp;background_color=09090b&amp;width=760&amp;height=165" width="72%" alt="Spotify Now Playing" />
   </a>
+</p>
+
+<!-- 06 · CONNECT -->
+<p align="center"><img src="./assets/galaxy-divider.svg" width="100%" alt="Galaxy Divider" /></p>
+<h3 align="center">📡 Connect &amp; Reach Out</h3>
+<p align="center">
+  <a href="https://chri5-007.github.io/PORTFOLIO/"><img src="./assets/cta-portfolio.svg" width="32%" alt="Open Portfolio" /></a>
+  <a href="https://github.com/Chri5-007"><img src="./assets/cta-profile.svg" width="32%" alt="GitHub Profile" /></a>
+  <a href="mailto:nchacou.ncho@iit.ci"><img src="./assets/cta-contact.svg" width="32%" alt="Contact Me" /></a>
 </p>
 
 <!-- FOOTER -->
