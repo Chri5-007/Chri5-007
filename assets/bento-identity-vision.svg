@@ -1,83 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="278" viewBox="0 0 860 278" role="img" aria-labelledby="id-title id-desc">
-  <title id="id-title">Identity, SOC Mission &amp; Core Interests</title>
-  <desc id="id-desc">Two-panel Cyber-SOC bento presenting Chris-Roland's CS specialization, SOC Analyst mission, and key technical interests.</desc>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0d071c"/>
-      <stop offset="100%" stop-color="#1b1036"/>
-    </linearGradient>
-    <linearGradient id="accentGrad" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#f5c6dc"/>
-      <stop offset="50%" stop-color="#38bdf8"/>
-      <stop offset="100%" stop-color="#c9a8f0"/>
-    </linearGradient>
-    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="0.7" fill="#c9a8f0" opacity="0.14"/>
-    </pattern>
-    <style>
-      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif; }
-      .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
-      .node-ping { transform-box: fill-box; transform-origin: center; animation: ping 2.4s ease-out infinite; }
-      .pkt-a { animation: pktFlow 3.4s linear infinite; }
-      .pkt-b { animation: pktFlow 4.2s linear 1.2s infinite; }
-      @keyframes ping { 0% { transform: scale(1); opacity: 0.9; } 80%, 100% { transform: scale(2.3); opacity: 0; } }
-      @keyframes pktFlow { 0% { transform: translateX(0); opacity: 0; } 15% { opacity: 1; } 85% { opacity: 1; } 100% { transform: translateX(350px); opacity: 0; } }
-      @media (prefers-reduced-motion: reduce) { .node-ping, .pkt-a, .pkt-b { animation: none !important; } }
-    </style>
-  </defs>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="100%" xmlns:c2pa="http://c2pa.org/manifest">
+<defs>
+  <linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#1e1b4b"/><stop offset="1" stop-color="#312e81"/></linearGradient>
+  <linearGradient id="t" x1="0" x2="1"><stop offset="0" stop-color="#c4b5fd"/><stop offset="1" stop-color="#38bdf8"/></linearGradient>
+  
+</defs>
+<rect width="1200" height="420" rx="16" fill="url(#g)" stroke="#818cf8" stroke-opacity=".4"/>
 
-  <!-- LEFT PANEL: PROFILE & SOC MISSION -->
-  <rect x="0.5" y="0.5" width="446" height="277" rx="14" fill="url(#bg)" stroke="#4c3678"/>
-  <rect x="1" y="1" width="445" height="276" rx="13" fill="url(#dots)"/>
-  <rect x="0.5" y="0.5" width="446" height="3" rx="1.5" fill="url(#accentGrad)"/>
-
-  <text x="24" y="34" fill="#f5c6dc" class="mono" font-size="11" font-weight="700" letter-spacing="1.4">01 // PROFILE &amp; SOC MISSION</text>
-  <line x1="24" y1="46" x2="422" y2="46" stroke="#c9a8f0" stroke-opacity="0.2"/>
-
-  <text x="24" y="74" fill="#f3ebf9" class="sans" font-size="16.5" font-weight="800">Computer Science Student</text>
-  <text x="24" y="96" fill="#38bdf8" class="mono" font-size="11.5" font-weight="700">SPECIALIZATION: COMPUTER NETWORKS &amp; TELECOMS</text>
-
-  <text x="24" y="124" fill="#d9b8f0" class="sans" font-size="12.5">• Learning programming &amp; modern web development</text>
-  <text x="24" y="146" fill="#d9b8f0" class="sans" font-size="12.5">• Building creative and useful web applications</text>
-  <text x="24" y="168" fill="#d9b8f0" class="sans" font-size="12.5">• Curious, persistent, and creative problem solver</text>
-
-  <!-- Highlighted Mission Box -->
-  <rect x="24" y="190" width="398" height="66" rx="10" fill="#130926" stroke="#f5c6dc" stroke-opacity="0.45"/>
-  <rect x="24" y="190" width="4" height="66" rx="2" fill="#f5c6dc"/>
-  <text x="40" y="213" fill="#f5c6dc" class="mono" font-size="10.5" font-weight="700">CAREER TARGET · SOC ANALYST</text>
-  <text x="40" y="234" fill="#f3ebf9" class="sans" font-size="12.5">Focused on threat detection, network security</text>
-  <text x="40" y="249" fill="#c9a8f0" class="sans" font-size="11.5">&amp; real-world traffic analysis.</text>
-
-  <!-- RIGHT PANEL: CORE INTERESTS & NETWORK PACKETS -->
-  <rect x="462.5" y="0.5" width="397" height="277" rx="14" fill="url(#bg)" stroke="#4c3678"/>
-  <rect x="463" y="1" width="396" height="276" rx="13" fill="url(#dots)"/>
-  <rect x="462.5" y="0.5" width="397" height="3" rx="1.5" fill="url(#accentGrad)"/>
-
-  <text x="486" y="34" fill="#38bdf8" class="mono" font-size="11" font-weight="700" letter-spacing="1.4">02 // CORE INTERESTS</text>
-  <circle class="node-ping" cx="826" cy="30" r="4" fill="#6ee7b7"/>
-  <circle cx="826" cy="30" r="3" fill="#6ee7b7"/>
-  <line x1="486" y1="46" x2="836" y2="46" stroke="#c9a8f0" stroke-opacity="0.2"/>
-
-  <!-- Interest Rows -->
-  <rect x="486" y="60" width="350" height="32" rx="8" fill="#140a29" stroke="#f5c6dc" stroke-opacity="0.38"/>
-  <text x="502" y="80" fill="#f5c6dc" class="mono" font-size="11" font-weight="700">[01]</text>
-  <text x="536" y="80" fill="#f3ebf9" class="sans" font-size="12.5" font-weight="600">Cybersecurity &amp; Threat Detection</text>
-
-  <rect x="486" y="100" width="350" height="32" rx="8" fill="#140a29" stroke="#38bdf8" stroke-opacity="0.38"/>
-  <text x="502" y="120" fill="#38bdf8" class="mono" font-size="11" font-weight="700">[02]</text>
-  <text x="536" y="120" fill="#f3ebf9" class="sans" font-size="12.5" font-weight="600">Computer Networks &amp; Traffic Analysis</text>
-
-  <rect x="486" y="140" width="350" height="32" rx="8" fill="#140a29" stroke="#c9a8f0" stroke-opacity="0.38"/>
-  <text x="502" y="160" fill="#c9a8f0" class="mono" font-size="11" font-weight="700">[03]</text>
-  <text x="536" y="160" fill="#f3ebf9" class="sans" font-size="12.5" font-weight="600">Web Development &amp; UI Craft</text>
-
-  <rect x="486" y="180" width="350" height="32" rx="8" fill="#140a29" stroke="#6ee7b7" stroke-opacity="0.38"/>
-  <text x="502" y="200" fill="#6ee7b7" class="mono" font-size="11" font-weight="700">[04]</text>
-  <text x="536" y="200" fill="#f3ebf9" class="sans" font-size="12.5" font-weight="600">Database Management (MySQL)</text>
-
-  <!-- Animated Packet Bus at Bottom -->
-  <line x1="486" y1="234" x2="836" y2="234" stroke="#4c3678" stroke-width="1.5" stroke-dasharray="4 4"/>
-  <circle class="pkt-a" cx="486" cy="234" r="3" fill="#f5c6dc"/>
-  <circle class="pkt-b" cx="486" cy="234" r="2.8" fill="#38bdf8"/>
-  <text x="486" y="256" fill="#d9b8f0" class="mono" font-size="10">[05] Always curious, always learning new tech.</text>
-</svg>
+<text x="40" y="55" font-family="'Fira Code', Consolas, monospace" font-size="26" font-weight="700" fill="url(#t)">01 · IDENTITY</text>
+<rect x="40" y="80" width="520" height="300" rx="14" fill="#312e81" stroke="#818cf8" stroke-opacity=".5"/>
+<text x="70" y="120" font-family="'Fira Code', Consolas, monospace" font-size="20" font-weight="700" fill="#eef2ff">Computer Science Student</text>
+<text x="70" y="150" font-family="'Fira Code', Consolas, monospace" font-size="15" fill="#a5b4fc">Networks &amp; Telecommunications</text>
+<text x="70" y="200" font-family="sans-serif" font-size="16" fill="#eef2ff">🎓 Specializing in Computer Networks and Telecoms</text>
+<text x="70" y="230" font-family="sans-serif" font-size="16" fill="#eef2ff">🌱 Currently learning programming and web development</text>
+<text x="70" y="260" font-family="sans-serif" font-size="16" fill="#eef2ff">🧠 Curious, persistent and creative</text>
+<text x="70" y="290" font-family="sans-serif" font-size="16" fill="#eef2ff">🏀 Outside coding: basketball, video games, music</text>
+<text x="70" y="335" font-family="'Fira Code', Consolas, monospace" font-size="13" fill="#a5b4fc">Consistency is the key to growth.</text>
+<rect x="600" y="80" width="560" height="300" rx="14" fill="#312e81" stroke="#818cf8" stroke-opacity=".5"/>
+<text x="630" y="120" font-family="'Fira Code', Consolas, monospace" font-size="20" font-weight="700" fill="#eef2ff">SOC Mission</text>
+<text x="630" y="150" font-family="sans-serif" font-size="16" fill="#a5b4fc">Aiming for a career as a SOC analyst:</text>
+<text x="630" y="180" font-family="sans-serif" font-size="16" fill="#eef2ff">threat detection and network security</text>
+<text x="630" y="230" font-family="'Fira Code', Consolas, monospace" font-size="20" font-weight="700" fill="#eef2ff">Core Interests</text>
+<text x="630" y="260" font-family="sans-serif" font-size="16" fill="#eef2ff">🛡️ Cybersecurity · 🌐 Web Development</text>
+<text x="630" y="290" font-family="sans-serif" font-size="16" fill="#eef2ff">🖥️ Networks &amp; traffic analysis · 🗄️ Databases</text>
+<text x="630" y="320" font-family="sans-serif" font-size="16" fill="#eef2ff">🚀 Learning new technologies</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTowOThlNjJmNy1hMzUxLTQyNjktOTE0YS0xZDliM2YwMzZjODYAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaPV4QGV+pwB+0DxO8UolxWYAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo3N2VlNzhiNy02ZWRjLTQ3MTQtOTc4My0yNWY1ZTZiNmIzZWRscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNomEhc80Nwbq7GFMjDMhlaxwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggA/Od+BNCYdGZQJaiQKoTHfVS9CN72feZqAFvbr73+hOkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaP3r9Yry9ou/ctp5bTbfa6QAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIEgU7jhGom9cO1qoUYDSo1sA5I/ls/Bboh3ynoHvZps0ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GQq0Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjA5OGU2MmY3LWEzNTEtNDI2OS05MTRhLTFkOWIzZjAzNmM4Ni9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjNmMDc0MjRlLWQ1YTktNGY0OC04OTdiLTc4MTQ5YzA2NTBkY3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCAD8534E0Jh0ZlAlqJAqhMd9VL0I3vZ95moAW9uvvf6E6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggVXbcWXLs3f7bfhXEKhqIlUCEDJ/++0vvzXzf6/d/faaiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggzPRjLCBiC8TStolynA8HGoVmZe4uJd87Gz7HsZvTtl50Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQFxPOd9H7/QoU1YHqz2FXg5beJZAVhCHBVcqt9YuK8rG5lAF+2LlxmBgLDw4SlgCaCvD/WECrcT1EfymO/IWnPY=</c2pa:manifest></metadata></svg>
