@@ -100,9 +100,11 @@
   <img src="./assets/bento-lifestyle-cyber.svg" width="100%" alt="Gaming, Basketball &amp; Daily Music" />
 </p>
 
+<h4 align="center">🎧 Live Spotify Activity</h4>
+
 <p align="center">
   <a href="https://spotibadge.vercel.app/redirect/.eJwVzk1vgjAcgPHv0rMk2Dfpbk0EHGoE59jgYoB_qxykrhCFLvvuw9tz-B2eX2TRG5KZxHmp1LR0Maw7YKwN1K2ZygRsIXl68HhCBiv5Pfvqpgt27_ft2ezG-NilpZtolF8_j7uwGDw-ppE24-YW_kQnLxtyY6PHt306-ThrwfZwGNvk6vjH6dlnsR-tL5umL8LBoAWC-WRrajVn085dKRAE0yqAhlLBWK2JXglGIdA0WFH8cv3sFICuKSY-wYL6pKo58_Gy8pUArrlq0N8_uoxHUA.bjOnPiifHMwE6HoOqwUYWfqfcxQ">
-    <img src="https://spotibadge.vercel.app/api/now-playing/.eJwVzk1vgjAcgPHv0rMk2Dfpbk0EHGoE59jgYoB_qxykrhCFLvvuw9tz-B2eX2TRG5KZxHmp1LR0Maw7YKwN1K2ZygRsIXl68HhCBiv5Pfvqpgt27_ft2ezG-NilpZtolF8_j7uwGDw-ppE24-YW_kQnLxtyY6PHt306-ThrwfZwGNvk6vjH6dlnsR-tL5umL8LBoAWC-WRrajVn085dKRAE0yqAhlLBWK2JXglGIdA0WFH8cv3sFICuKSY-wYL6pKo58_Gy8pUArrlq0N8_uoxHUA.bjOnPiifHMwE6HoOqwUYWfqfcxQ.svg?content_size=medium&amp;background_type=blur_dark&amp;border_color=ffffff&amp;background_color=181414&amp;width=540&amp;height=135" alt="Spotify Now Playing" />
+    <img src="https://spotibadge.vercel.app/api/now-playing/.eJwVzk1vgjAcgPHv0rMk2Dfpbk0EHGoE59jgYoB_qxykrhCFLvvuw9tz-B2eX2TRG5KZxHmp1LR0Maw7YKwN1K2ZygRsIXl68HhCBiv5Pfvqpgt27_ft2ezG-NilpZtolF8_j7uwGDw-ppE24-YW_kQnLxtyY6PHt306-ThrwfZwGNvk6vjH6dlnsR-tL5umL8LBoAWC-WRrajVn085dKRAE0yqAhlLBWK2JXglGIdA0WFH8cv3sFICuKSY-wYL6pKo58_Gy8pUArrlq0N8_uoxHUA.bjOnPiifHMwE6HoOqwUYWfqfcxQ.svg?content_size=large&amp;background_type=blur_dark&amp;border_color=52525b&amp;background_color=09090b&amp;width=760&amp;height=165" width="72%" alt="Spotify Now Playing" />
   </a>
 </p>
 
