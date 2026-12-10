@@ -100,6 +100,12 @@
   <img src="./assets/bento-lifestyle-cyber.svg" width="100%" alt="Gaming, Basketball &amp; Daily Music" />
 </p>
 
+<p align="center">
+  <a href="https://spotibadge.vercel.app/redirect/.eJwVzk1vgjAcgPHv0rMk2Dfpbk0EHGoE59jgYoB_qxykrhCFLvvuw9tz-B2eX2TRG5KZxHmp1LR0Maw7YKwN1K2ZygRsIXl68HhCBiv5Pfvqpgt27_ft2ezG-NilpZtolF8_j7uwGDw-ppE24-YW_kQnLxtyY6PHt306-ThrwfZwGNvk6vjH6dlnsR-tL5umL8LBoAWC-WRrajVn085dKRAE0yqAhlLBWK2JXglGIdA0WFH8cv3sFICuKSY-wYL6pKo58_Gy8pUArrlq0N8_uoxHUA.bjOnPiifHMwE6HoOqwUYWfqfcxQ">
+    <img src="https://spotibadge.vercel.app/api/now-playing/.eJwVzk1vgjAcgPHv0rMk2Dfpbk0EHGoE59jgYoB_qxykrhCFLvvuw9tz-B2eX2TRG5KZxHmp1LR0Maw7YKwN1K2ZygRsIXl68HhCBiv5Pfvqpgt27_ft2ezG-NilpZtolF8_j7uwGDw-ppE24-YW_kQnLxtyY6PHt306-ThrwfZwGNvk6vjH6dlnsR-tL5umL8LBoAWC-WRrajVn085dKRAE0yqAhlLBWK2JXglGIdA0WFH8cv3sFICuKSY-wYL6pKo58_Gy8pUArrlq0N8_uoxHUA.bjOnPiifHMwE6HoOqwUYWfqfcxQ.svg?content_size=medium&amp;background_type=blur_dark&amp;border_color=ffffff&amp;background_color=181414&amp;width=540&amp;height=135" alt="Spotify Now Playing" />
+  </a>
+</p>
+
 <!-- FOOTER -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:09090B,50:18181B,100:09090B&amp;fontColor=D4D4D8&amp;height=115&amp;section=footer&amp;text=Consistency%20is%20the%20key%20to%20growth.&amp;fontSize=20&amp;fontAlignY=68&amp;animation=fadeIn" width="100%" alt="Monochrome Footer Wave" />
